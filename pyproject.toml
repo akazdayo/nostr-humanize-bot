@@ -1,0 +1,10 @@
+[project]
+name = "nostr-human-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "any-llm-sdk[lmstudio]>=1.6.0",
+    "nostr-sdk>=0.44.0",
+]
